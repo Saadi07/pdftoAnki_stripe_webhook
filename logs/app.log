@@ -1,0 +1,20 @@
+[31m2023-10-04 22:57:56 p2040 {/Users/ammar/PDF2Anki_Stripe_Service/database/db.py:20} ERROR - Cannot connect to database : localhost:27017: [Errno 61] Connection refused, Timeout: 2.0s, Topology Description: <TopologyDescription id: 651da7a0b0cef95013f575c2, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused')>]>[0m
+[32m2023-10-04 22:58:23 p2170 {/Users/ammar/PDF2Anki_Stripe_Service/database/db.py:17} INFO - Database connected[0m
+[32m2023-10-04 22:58:23 p2170 {/Users/ammar/PDF2Anki_Stripe_Service/app.py:27} INFO - Stripe Server Started ....[0m
+[32m2023-10-06 19:00:28 p427338 {/home/azureuser/PDF2ANKI/stripe_web_hook/database/db.py:17} INFO - Database connected[0m
+[32m2023-10-06 19:00:28 p427338 {app.py:27} INFO - Stripe Server Started ....[0m
+[32m2023-10-06 19:54:06 p432840 {/home/azureuser/PDF2ANKI/stripe_web_hook/database/db.py:17} INFO - Database connected[0m
+[32m2023-10-06 19:54:06 p432840 {app.py:27} INFO - Stripe Server Started ....[0m
+[32m2023-10-07 12:54:40 p486304 {/home/azureuser/PDF2ANKI/stripe_web_hook/database/db.py:17} INFO - Database connected[0m
+[32m2023-10-07 12:54:40 p486304 {app.py:27} INFO - Stripe Server Started ....[0m
+[31m2023-10-07 12:59:06 p486304 {/home/azureuser/PDF2ANKI/stripe_web_hook/router/payment_router.py:19} ERROR - Error at evaluating stripe customer_subscribed webhook request : 'price_1Nya0FBq9wKpTouN5vYvMHqq'[0m
+[32m2023-10-07 14:23:17 p493071 {/home/azureuser/PDF2ANKI/stripe_web_hook/database/db.py:17} INFO - Database connected[0m
+[32m2023-10-07 14:23:17 p493071 {app.py:27} INFO - Stripe Server Started ....[0m
+[32m2023-10-07 19:48:58 p16915 {/home/saadi09/Documents/InsightHub Projects/stripe_web_hook/database/db.py:17} INFO - Database connected[0m
+[32m2023-10-07 19:48:58 p16915 {app.py:27} INFO - Stripe Server Started ....[0m
+[32m2023-10-07 19:49:16 p17017 {/home/saadi09/Documents/InsightHub Projects/stripe_web_hook/database/db.py:17} INFO - Database connected[0m
+[32m2023-10-07 19:49:16 p17017 {app.py:27} INFO - Stripe Server Started ....[0m
+[32m2023-10-07 19:49:26 p17064 {/home/saadi09/Documents/InsightHub Projects/stripe_web_hook/database/db.py:17} INFO - Database connected[0m
+[32m2023-10-07 19:49:26 p17064 {app.py:27} INFO - Stripe Server Started ....[0m
+[32m2023-10-07 19:49:43 p17174 {/home/saadi09/Documents/InsightHub Projects/stripe_web_hook/database/db.py:17} INFO - Database connected[0m
+[32m2023-10-07 19:49:43 p17174 {app.py:27} INFO - Stripe Server Started ....[0m

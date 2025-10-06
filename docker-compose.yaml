@@ -1,0 +1,12 @@
+version: '3.9'
+services:
+  stripe_web_hook:
+    image: stripe_web_hook:latest
+    ports:
+      - '8001:8001'
+    environment:
+      - DB_HOST=mongodb
+      - DB_POST=27017
+      - STRIPE_API_KEY_TEST=sk_test_51NMcMTBq9wKpTouNuRypkZjAfQFyW1UYIe3c6Z2TKRPzVqwibhUwlc4H5O4kdrcN68IDaU6rDV9O1xSlG2chqKln00gqDalTWr
+      - PAYMENT_PLANS={"price_1NWrrqBq9wKpTouNNXZc0tD5":"monthly","price_1NWrrqBq9wKpTouNNXZc0tD6":"yearly","price_1NaPANBq9wKpTouNv1isGu8L":"life_time"}
+    restart: always
